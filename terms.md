@@ -1,7 +1,7 @@
 # Terms of Service
 
-**Effective date:** [EFFECTIVE_DATE]  
-**Last updated:** [EFFECTIVE_DATE]
+**Effective date:** May 20, 2026  
+**Last updated:** May 20, 2026
 
 **Operator:** Ashish Kapoor (“we,” “us,” “our”)  
 **App:** Lovebomb (iOS)  
@@ -115,7 +115,7 @@ You agree to indemnify and hold us harmless from claims arising out of your cont
 
 ## 12. Disputes and governing law
 
-These Terms are governed by the laws of **[JURISDICTION, e.g. State of California, USA]**, without regard to conflict-of-law rules. Exclusive venue for disputes shall be in **[COURTS_LOCATION]**, unless applicable consumer law requires otherwise.
+These Terms are governed by the laws of the **State of New Jersey, USA**, without regard to conflict-of-law rules. Exclusive venue for disputes shall be in the **state and federal courts located in New Jersey**, unless applicable consumer law requires otherwise.
 
 You may also have mandatory rights under the laws of your country of residence.
 

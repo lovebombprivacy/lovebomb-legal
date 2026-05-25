@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** [EFFECTIVE_DATE]  
-**Last updated:** [EFFECTIVE_DATE]
+**Effective date:** May 20, 2026  
+**Last updated:** May 20, 2026
 
 **Operator:** Ashish Kapoor (“we,” “us,” “our”)  
 **App:** Lovebomb (iOS)  
