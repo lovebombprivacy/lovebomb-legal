@@ -3,7 +3,7 @@
 **Effective date:** [EFFECTIVE_DATE]  
 **Last updated:** [EFFECTIVE_DATE]
 
-**Operator:** [OPERATOR_NAME] (“we,” “us,” “our”)  
+**Operator:** Ashish Kapoor (“we,” “us,” “our”)  
 **App:** Lovebomb (iOS)  
 **Contact:** lovebomb.privacy@gmail.com
 
@@ -135,4 +135,4 @@ We may update this policy. We will post the new effective date at the top of thi
 
 **Privacy:** lovebomb.privacy@gmail.com  
 **Support:** lovebomb.privacy@gmail.com  
-**Operator:** [OPERATOR_NAME] — lovebomb.privacy@gmail.com
+**Operator:** Ashish Kapoor — lovebomb.privacy@gmail.com

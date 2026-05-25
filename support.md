@@ -1,6 +1,6 @@
 # Lovebomb — Help & Support
 
-**Operator:** [OPERATOR_NAME]  
+**Operator:** Ashish Kapoor  
 **Email:** lovebomb.privacy@gmail.com  
 **Response time:** We aim to reply within **2 business days**.
 

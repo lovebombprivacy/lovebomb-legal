@@ -3,7 +3,7 @@
 **Effective date:** [EFFECTIVE_DATE]  
 **Last updated:** [EFFECTIVE_DATE]
 
-**Operator:** [OPERATOR_NAME] (“we,” “us,” “our”)  
+**Operator:** Ashish Kapoor (“we,” “us,” “our”)  
 **App:** Lovebomb (iOS)  
 **Contact:** lovebomb.privacy@gmail.com
 
@@ -99,7 +99,7 @@ WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF
 
 ## 10. Limitation of liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, [OPERATOR_NAME] AND ITS AFFILIATES, OFFICERS, AND EMPLOYEES WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE OR INTERACTIONS WITH OTHER USERS.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, Ashish Kapoor AND ITS AFFILIATES, OFFICERS, AND EMPLOYEES WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE OR INTERACTIONS WITH OTHER USERS.
 
 OUR TOTAL LIABILITY FOR ANY CLAIM ARISING FROM THESE TERMS OR THE SERVICE WILL NOT EXCEED THE GREATER OF (A) AMOUNTS YOU PAID US IN THE TWELVE MONTHS BEFORE THE CLAIM OR (B) **USD $100**.
 
@@ -138,6 +138,6 @@ Sections that by nature should survive (licenses granted for enforcement, discla
 ## 15. Contact
 
 **Support:** lovebomb.privacy@gmail.com  
-**Operator:** [OPERATOR_NAME] — lovebomb.privacy@gmail.com
+**Operator:** Ashish Kapoor — lovebomb.privacy@gmail.com
 
 **Apple standard EULA:** If you do not provide a custom EULA URL in App Store Connect, Apple’s standard Licensed Application End User License Agreement applies in addition to these Terms where consistent.
