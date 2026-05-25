@@ -32,7 +32,7 @@ We do **not** guarantee matches, responses, or any particular outcome. **You are
 
 - Sign in via **Sign in with Apple** and/or **Google Sign-In** as offered in the app.
 - You are responsible for activity on your account and for keeping your device secure.
-- You may **delete your account** at any time: **Me → Privacy & account → Delete account**. Deletion is permanent and removes your profile from discovery and matches as described in our Privacy Policy.
+- You may **delete your account** at any time: **Me → Privacy & account → Delete account**. Deletion is **permanent and prompt**: your profile, photos, matches, messages, and related data are removed from our active systems as described in our Privacy Policy (no undo period in the current app).
 - We may suspend or terminate accounts that violate these Terms or pose a safety risk.
 
 ---

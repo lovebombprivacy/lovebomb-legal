@@ -38,7 +38,7 @@ Open **Discover** → preferences (filters for age, distance, and other options)
 2. Tap **Privacy & account**
 3. Tap **Delete account** and confirm
 
-Deletion is **permanent**. Your profile, matches, and messages are removed from the Service as described in our [Privacy Policy](privacy).
+Deletion is **permanent and prompt**: your profile, photos, matches, messages, and related account data are deleted from our active systems when you confirm. There is no undo window. See our [Privacy Policy](privacy) for details and exceptions (e.g. backups).
 
 ### How do I report or block someone?
 

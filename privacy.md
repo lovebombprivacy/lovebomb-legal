@@ -77,11 +77,22 @@ Profile photos may be scanned using automated tools (e.g. AWS Rekognition) in pr
 
 ---
 
-## 6. Data retention
+## 6. Data retention and account deletion
 
-We retain your information while your account is active. When you **delete your account** (in the app: Me → Privacy & account → Delete account), we remove or anonymize your profile, matches, and associated data within a reasonable period, except where we must retain data for legal, security, or dispute purposes.
+We retain your information while your account is active.
 
-Backups and logs may persist for a limited time before deletion.
+When you **delete your account** (Me → Privacy & account → Delete account), we **permanently delete** your account and associated personal data from our active systems **promptly**, including:
+
+- Your profile and discovery preferences  
+- Profile photos (including files stored with our cloud provider)  
+- Matches, swipes, messages, blocks, and device tokens tied to your account  
+- First-party analytics events linked to your user ID  
+
+You will be signed out and removed from discovery immediately. You may sign in again later with the same Apple or Google account to create a **new** account (prior data will not be restored).
+
+**Exceptions (not kept as an active dating profile):** Automated database backups and operational logs may retain fragments for a limited period before they expire. Content you sent may have been seen by other users before deletion. We do not use your deleted data to operate the Service.
+
+There is **no** post-deletion grace period or undo in the current version of the app.
 
 ---
 
